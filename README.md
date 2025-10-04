@@ -7,24 +7,17 @@ cagentで実行できるコマンドヘルパーエージェントです。
 
 ```bash
 # Homebrewを使用してインストール
-brew install cagent
+$ brew install cagent
+# インストールされているか確認
+$ cagent --version
 ```
 
-### インストール確認
-
-```bash
-# バージョン確認
-cagent --version
-```
-
-正しくインストールされている場合、バージョン情報が表示されます。
-
-## MCPサーバ-DuckDuckGoの追加
+## MCPサーバ「DuckDuckGo」の追加
 
 1. バージョンが4.42以上のDocker Desktopをインストールしてください。
 2. Docker Desktopのダッシュボードの「MCP toolkit」から「DuckDuckGo」を検索し、＋ボタンを押して追加してください。
 
-![DuckDuckGo MCP設定](cagent_command_helper_agant/duckduckgo.png)
+![DuckDuckGo MCP設定](duckduckgo.png)
 
 ## 機能
 
