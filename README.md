@@ -12,6 +12,17 @@ $ brew install cagent
 $ cagent --version
 ```
 
+## API keyの設定
+
+使用するAPI keyを環境変数として追加してください。
+
+```
+export OPENAI_API_KEY={OpenAI API key}
+export ANTHROPIC_API_KEY={Anthropic API key}
+export GOOGLE_API_KEY={Google API key}
+```
+※ OpenAI以外のAPI keyを使用する場合、command_helper.yamlの6行目のモデル「openai/gpt-4o」の箇所は使用するモデルに変更してください。
+
 ## MCPサーバ「DuckDuckGo」の追加
 
 1. バージョンが4.42以上のDocker Desktopをインストールしてください。
